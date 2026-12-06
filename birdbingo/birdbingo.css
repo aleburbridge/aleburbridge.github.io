@@ -1,0 +1,9 @@
+.bingo-card {
+    width: 50vw;
+}
+
+@media (max-width: 1000px) {
+    .bingo-card {
+        width: 100vw;
+    }
+}
