@@ -16,8 +16,8 @@ hr {
 
 .homepage-body {
 
-    margin-left: 15vw;
-    margin-right: 15vw;
+    margin-left: 35vw;
+    margin-right: 35vw;
 
 }
 
@@ -41,7 +41,7 @@ body {
     background-color: var(--ink);
     background-image:
         linear-gradient(
-            color-mix(in srgb, var(--ink) 90%, transparent) 18rem,
+            color-mix(in srgb, var(--ink) 90%, transparent) 9rem,
             color-mix(in srgb, var(--ink) 62%, transparent)
         ),
         url("../images/squiggle.png");
@@ -72,9 +72,9 @@ body {
 
 .homepage .projects-container {
     padding: 0.85rem 1rem;
-    margin-bottom: 0.75rem;
+    margin-top: 0.75rem;
     border-radius: 1rem;
-    background-color: color-mix(in srgb, var(--midnight-blue) 55%, transparent);
+    background-color: color-mix(in srgb, var(--midnight-blue) 75%, transparent);
     line-height: 1.4;
 }
 
@@ -93,10 +93,6 @@ body {
 
 .art-swap img {
     grid-area: 1 / 1;
-}
-
-.art-swap img,
-.projects-container img {
     width: 100%;
     height: auto;
     filter: invert(1) brightness(.87) sepia(.26);
@@ -144,4 +140,40 @@ body {
     align-items: center;
     gap: 0.65rem;
     margin-bottom: 0.25rem;
+}
+
+.projects-container a::before {
+    content: "";
+    width: 100%;
+    aspect-ratio: 1;
+    background-color: var(--ivory);
+    mask: var(--icon-image) center / contain no-repeat;
+}
+
+.projects-container a:visited::before {
+    background-color: var(--olive-gold);
+}
+
+.number-memory-test {
+    --icon-image: url("../images/projects/number-memory-test.png");
+}
+
+.wikipedia-rabbit {
+    --icon-image: url("../images/projects/wikipedia-rabbit.png");
+}
+
+.discord-bot {
+    --icon-image: url("../images/projects/531-bot.png");
+}
+
+.telimpromptu {
+    --icon-image: url("../images/projects/telimpromptu.png");
+}
+
+.citation-needed {
+    --icon-image: url("../images/projects/citation-needed.png");
+}
+
+.calisthenics-slop {
+    --icon-image: url("../images/projects/calisthenics-slop.png");
 }
