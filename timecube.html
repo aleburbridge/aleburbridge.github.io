@@ -1,8 +1,17 @@
 <style>
 
+:root {
+    color-scheme: dark;
+}
+
+body {
+    margin: 0;
+}
+
 .scroll-left {
     height: 50px;	
     overflow: hidden;
+    scrollbar-width: none; /* Firefox */
     position: relative;
 }
 .scroll-left p {
@@ -12,7 +21,7 @@
     margin: 0;
     line-height: 50px;
     text-align: center;
-    color: white;
+    color: #f2e8da;
     white-space: nowrap;
     /* Starting position */
     -moz-transform:translateX(100vw);

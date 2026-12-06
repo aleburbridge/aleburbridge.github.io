@@ -29,24 +29,120 @@ body {
     font-family: sans-serif;
 }
 
+.homepage {
+    --ink: #0b0a0e;
+    --midnight-blue: #10182b;
+    --magenta: #eb328c;
+    --olive-gold: #a28b55;
+    --ivory: #f2e8da;
+    display: flow-root;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-color: var(--ink);
+    background-image:
+        linear-gradient(
+            color-mix(in srgb, var(--ink) 90%, transparent) 18rem,
+            color-mix(in srgb, var(--ink) 62%, transparent)
+        ),
+        url("./images/squiggle.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: var(--ivory);
+    color-scheme: dark;
+}
+
+.homepage a {
+    color: var(--magenta);
+}
+
+.homepage a:hover {
+    color: var(--ivory);
+}
+
+.homepage a:focus-visible {
+    outline: 2px solid var(--olive-gold);
+    outline-offset: 3px;
+}
+
+.homepage hr {
+    border: 0;
+    background-color: var(--olive-gold);
+}
+
+.homepage .projects-container {
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.75rem;
+    border-radius: 1rem;
+    background-color: color-mix(in srgb, var(--midnight-blue) 55%, transparent);
+    line-height: 1.4;
+}
+
 .header {
     margin-top: 3rem;
 }
+
+.name-art {
+    width: min(100%, 300px);
+    margin: 0 auto;
+}
+
+.art-swap {
+    display: grid;
+}
+
+.art-swap img {
+    grid-area: 1 / 1;
+}
+
+.art-swap img,
+.projects-container img {
+    width: 100%;
+    height: auto;
+    filter: invert(1) brightness(.87) sepia(.26);
+}
+
+.art-swap-hover {
+    opacity: 0;
+}
+
+@media (hover: hover) {
+    .art-swap:hover img {
+        opacity: 0;
+    }
+
+    .art-swap:hover .art-swap-hover {
+        opacity: 1;
+    }
+}
+
 .name {
     font-size: 1.5em;
 }
 
-.ceiling-fan {
-    position: absolute;
-    top: 0;
-    right: 15vw;
-    width: 200px;
-    z-index: 999;
-    pointer-events: none;
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem 1.5rem;
+}
+
+.links .art-swap {
+    width: 5rem;
+}
+
+@media (max-width: 720px) {
+    .homepage-body {
+        margin-inline: 6vw;
+    }
 }
 
 .projects-container a {
-    display: block;
+    display: grid;
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    align-items: center;
+    gap: 0.65rem;
     margin-bottom: 0.25rem;
 }
 
