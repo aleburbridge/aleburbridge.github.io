@@ -82,8 +82,6 @@ This is a static HTML/CSS/JavaScript portfolio website with memory games. The pr
 ├── birdbingo/               # Bird Bingo script and stylesheet
 ├── experiments/timecube/    # Time Cube stylesheet and scrolling-text demo
 ├── Number-Memorization-Game/ # Published number and symbol games
-├── apps/calisthenics-slop/   # React app source and build instructions
-├── calisthenics-slop/       # Published Calisthenics Slop build
 ├── images/                  # Site artwork, project thumbnails, and source art
 └── docs/                    # Local setup guide
 ```
@@ -115,7 +113,7 @@ Install the "Live Server" extension in VS Code and right-click on `index.html` �
 ## 🔍 Development Notes
 
 - The portfolio and memory games are static HTML, CSS, and JavaScript.
-- Calisthenics Slop uses a separate Vite build. See its [development instructions](../apps/calisthenics-slop/README.md).
+- Calisthenics Slop deploys from [its own repository](https://github.com/aleburbridge/calisthenics-slop) to [stuffbyalex.net/calisthenics-slop](https://stuffbyalex.net/calisthenics-slop/).
 - Responsive design works on mobile and desktop
 - Uses Google Fonts (Inconsolata, Rubik) for typography
 
