@@ -147,9 +147,3 @@ body {
     height: auto;
     filter: invert(1) sepia(.26) brightness(.94);
 }
-
-.music-of-the-spheres img {
-    filter: none;
-    image-rendering: pixelated;
-    mix-blend-mode: screen;
-}

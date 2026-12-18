@@ -113,6 +113,7 @@ Install the "Live Server" extension in VS Code and right-click on `index.html` ‚
 ## üîç Development Notes
 
 - The portfolio and memory games are static HTML, CSS, and JavaScript.
+- Music of the Spheres deploys from [its own repository](https://github.com/aleburbridge/the-music-of-the-spheres) to [stuffbyalex.net/the-music-of-the-spheres](https://stuffbyalex.net/the-music-of-the-spheres/).
 - Calisthenics Slop deploys from [its own repository](https://github.com/aleburbridge/calisthenics-slop) to [stuffbyalex.net/calisthenics-slop](https://stuffbyalex.net/calisthenics-slop/).
 - Responsive design works on mobile and desktop
 - Uses Google Fonts (Inconsolata, Rubik) for typography
