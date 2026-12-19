@@ -1,6 +1,7 @@
 var numberTimer;
 var blankSpace;
 var numberlistlength = 5;
+const digits = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 let answerBox = document.getElementById("answer");
 numberArray = []
 answerArray = []
@@ -16,11 +17,28 @@ function numberTimerFunction() {
     lengthCount();
 }
 
+function availableDigits(sequence) {
+    const last = sequence[sequence.length - 1];
+    const previous = sequence[sequence.length - 2];
+    // Keep each span of six distinct without exhausting the pool in long rounds.
+    const recent = sequence.slice(-5);
+    const history = sequence.slice(-10).join("");
 
+    return digits.filter(digit => {
+        if (recent.includes(digit)) return false;
+        if (sequence.length < 2) return true;
+
+        // Keep a pair from repeating even after its digits become available again.
+        if (history.includes(`${last}${digit}`)) return false;
+
+        // Block equal steps across three digits, including wraparound (890).
+        return (digit - last + 10) % 10 !== (last - previous + 10) % 10;
+    });
+}
 
 function randomNumber() {
-    // generates random number, displays it, then pushes it to array
-    var currentNumber = Math.floor((Math.random() * 9));
+    const choices = availableDigits(numberArray);
+    const currentNumber = choices[Math.floor(Math.random() * choices.length)];
     document.getElementById("numberDisplay").innerHTML = currentNumber;
     setTimeout(function(){ document.getElementById("numberDisplay").innerHTML = "&nbsp;"; }, 500);
     numberArray.push(currentNumber)
