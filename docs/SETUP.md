@@ -76,7 +76,6 @@ This is a static HTML/CSS/JavaScript portfolio website with memory games. The pr
 
 ```
 ├── index.html               # Portfolio homepage
-├── big-orange-heads/        # Multiplayer game, solo demo and browser assets
 ├── birdbingo.html           # Bird Bingo page
 ├── timecube.html            # Time Cube embed
 ├── css/                     # Shared site stylesheet
@@ -116,20 +115,9 @@ Install the "Live Server" extension in VS Code and right-click on `index.html` �
 - The portfolio and memory games are static HTML, CSS, and JavaScript.
 - Music of the Spheres deploys from [its own repository](https://github.com/aleburbridge/the-music-of-the-spheres) to [stuffbyalex.net/the-music-of-the-spheres](https://stuffbyalex.net/the-music-of-the-spheres/).
 - Calisthenics Slop deploys from [its own repository](https://github.com/aleburbridge/calisthenics-slop) to [stuffbyalex.net/calisthenics-slop](https://stuffbyalex.net/calisthenics-slop/).
+- Big Orange Heads deploys from [its own repository](https://github.com/aleburbridge/big-orange-heads) to [stuffbyalex.net/big-orange-heads](https://stuffbyalex.net/big-orange-heads/). Pushing to the game’s `main` branch publishes the [lobby and solo demo](https://github.com/aleburbridge/big-orange-heads/blob/main/docs/development.md#github-pages-deployment). Keep only the link and thumbnail here.
 - Responsive design works on mobile and desktop
 - Uses Google Fonts (Inconsolata, Rubik) for typography
-
-### Updating Big Orange Heads
-
-The [multiplayer lobby](https://stuffbyalex.net/big-orange-heads/) pairs phones through Firebase and prefers direct WebRTC connections. The [solo demo](https://stuffbyalex.net/big-orange-heads/?demo) runs entirely in the browser. The private game repository builds both separately from the Rust LAN host. To refresh the published files with both repositories checked out side by side, run these commands from the portfolio root.
-
-```sh
-npm --prefix ../big-orange-heads ci
-npm --prefix ../big-orange-heads run build:pages
-rsync -a --delete ../big-orange-heads/release/pages/ big-orange-heads/
-```
-
-Review and commit the updated `big-orange-heads/` folder here. Pushing the portfolio to `main` publishes the new build.
 
 ## 📄 License
 
