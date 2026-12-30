@@ -76,7 +76,7 @@ This is a static HTML/CSS/JavaScript portfolio website with memory games. The pr
 
 ```
 ├── index.html               # Portfolio homepage
-├── big-orange-heads/        # Published solo game and browser assets
+├── big-orange-heads/        # Multiplayer game, solo demo and browser assets
 ├── birdbingo.html           # Bird Bingo page
 ├── timecube.html            # Time Cube embed
 ├── css/                     # Shared site stylesheet
@@ -121,7 +121,7 @@ Install the "Live Server" extension in VS Code and right-click on `index.html` �
 
 ### Updating Big Orange Heads
 
-The [solo game](https://stuffbyalex.net/big-orange-heads/) runs entirely in the browser. The private game repository builds it separately from the Rust LAN host. To refresh the published files with both repositories checked out side by side, run these commands from the portfolio root.
+The [multiplayer lobby](https://stuffbyalex.net/big-orange-heads/) pairs phones through Firebase and prefers direct WebRTC connections. The [solo demo](https://stuffbyalex.net/big-orange-heads/?demo) runs entirely in the browser. The private game repository builds both separately from the Rust LAN host. To refresh the published files with both repositories checked out side by side, run these commands from the portfolio root.
 
 ```sh
 npm --prefix ../big-orange-heads ci
