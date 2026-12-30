@@ -1,0 +1,250 @@
+{
+  "startingStats": {
+    "genieousness": 0,
+    "iq": 100,
+    "strength": 1,
+    "piousness": 0,
+    "love": 0,
+    "respect": 0,
+    "luck": 1,
+    "gold": 100
+  },
+  "iq": {
+    "wingdingsPercentByIQ": {
+      "0": 100,
+      "1": 95,
+      "25": 65,
+      "50": 35,
+      "75": 15,
+      "100": 5
+    }
+  },
+  "balance": {
+    "dragonPriceGold": 3000,
+    "dragonStrengthBonus": 25,
+    "wishCopyPriceGold": 500,
+    "wishCopiesPerRound": 1
+  },
+  "choices": {
+    "timeoutSeconds": 30,
+    "relicOfferSize": 3
+  },
+  "deck": {
+    "startingCommonCopies": 12,
+    "randomAdditions": 4,
+    "humanOfferSize": 3,
+    "genieOfferSize": 5,
+    "rarityWeights": {
+      "common": 60,
+      "uncommon": 27,
+      "rare": 10,
+      "legendary": 3
+    }
+  },
+  "wishes": {
+    "leftmostWish": {
+      "rarity": "common",
+      "iq": 2
+    },
+    "middleManagement": {
+      "rarity": "common",
+      "gold": 25
+    },
+    "illHaveWhatTheyreHaving": {
+      "rarity": "common",
+      "respect": 2
+    },
+    "fluentInWingdings": {
+      "rarity": "legendary",
+      "genieousness": 1
+    },
+    "freshlySqueezed": {
+      "rarity": "common",
+      "gold": 40
+    },
+    "severancePay": {
+      "rarity": "common",
+      "gold": 100,
+      "luck": 2
+    },
+    "theComebackKid": {
+      "rarity": "common",
+      "strength": 2
+    },
+    "iVotedForTheOtherOne": {
+      "rarity": "uncommon",
+      "genieousness": 1
+    },
+    "sweptUnderTheRug": {
+      "rarity": "uncommon",
+      "luck": 5
+    },
+    "suddenWealth": {
+      "rarity": "common",
+      "gold": 75
+    },
+    "thoughtsAndPrayers": {
+      "rarity": "common",
+      "lossesRequired": 3,
+      "piousness": 100
+    },
+    "myNakama": {
+      "rarity": "legendary",
+      "strength": 1,
+      "strengthPerIqLoss": 2
+    },
+    "employeeOfTheMonth": {
+      "rarity": "rare",
+      "tasksRequired": 3,
+      "genieousness": 1
+    }
+  },
+  "wheel": {
+    "spinSeconds": 3
+  },
+  "minigames": {
+    "asyncChess": {
+      "iqGain": 1,
+      "moveCooldownSeconds": 3,
+      "durationSeconds": 60,
+      "genieSecondsPerExtraHuman": 2,
+      "secondsPerStrength": 0.5
+    },
+    "phoneThrow": {
+      "baseIqLoss": 7,
+      "attempts": 1,
+      "gestureWindowSeconds": 5,
+      "iqLossGrowthPercentPerRound": 10,
+      "startWindowSeconds": 10,
+      "peakAccelerationMps2": 3,
+      "maxAccelerationMps2": 12,
+      "swipeScalePixelsPerSecond": 1700,
+      "maxHeightMeters": 30,
+      "genieBoostPercentPerHuman": 2,
+      "boostPercentPerStrength": 0.75,
+      "tailwindPercent": 12
+    },
+    "punching": {
+      "baseIqLoss": 6,
+      "durationSeconds": 15,
+      "peakAccelerationMps2": 6,
+      "resetAccelerationMps2": 2,
+      "minPunchIntervalMs": 180,
+      "iqLossGrowthPercentPerRound": 10,
+      "genieAssistPercentPerHuman": 2,
+      "assistPercentPerStrength": 0.5,
+      "maxAssistPercent": 40,
+      "modifierAssistPercent": 15
+    },
+    "dontSpill": {
+      "baseIqLoss": 3,
+      "durationSeconds": 20,
+      "tiltToleranceDegrees": 8,
+      "spillPercentPerSecondPerExcessDegree": 0.5,
+      "iqLossGrowthPercentPerRound": 10,
+      "genieDegreesPerHuman": 0.3,
+      "degreesPerStrength": 0.1,
+      "extraToleranceDegrees": 3,
+      "spillReductionPercent": 35,
+      "touchDriftDegrees": 14,
+      "touchDriftPeriodSeconds": 5
+    },
+    "pachinko": {
+      "baseIqLoss": 4,
+      "ballsPerPlayer": 5,
+      "pocketPointsLeftToRight": [
+        100,
+        50,
+        25,
+        10,
+        5,
+        10,
+        25,
+        50,
+        100
+      ],
+      "iqLossGrowthPercentPerRound": 10,
+      "geniePointsPerHuman": 5,
+      "pointsPerStrength": 1
+    },
+    "horseRace": {
+      "baseIqLoss": 5,
+      "trackUnits": 80,
+      "unitsPerValidTap": 1,
+      "iqLossGrowthPercentPerRound": 10,
+      "genieLeadPercentPerHuman": 1,
+      "leadPercentPerStrength": 0.5
+    }
+  },
+  "relics": {
+    "rockTheBaby": {
+      "intervalSeconds": [
+        35,
+        55
+      ],
+      "taskWindowSeconds": 8,
+      "rockingSeconds": 3,
+      "minimumCycles": 3,
+      "minimumTiltDegrees": 10,
+      "iqBonus": 3
+    },
+    "battleCry": {
+      "intervalSeconds": [
+        40,
+        60
+      ],
+      "taskWindowSeconds": 6,
+      "aboveAmbientDb": 12,
+      "holdMs": 350,
+      "strengthBonus": 8,
+      "boostSeconds": 15,
+      "ambientSampleMs": 500
+    }
+  },
+  "popups": {
+    "checkIntervalSeconds": 5,
+    "chancePerPlayerPercent": 5,
+    "cooldownSeconds": 10,
+    "luckBonusPercentPerPoint": 2,
+    "luckMaxBonusPercent": 100,
+    "betNow": {
+      "weight": 1,
+      "wagerStepGold": 1,
+      "doubleWeight": 75,
+      "tripleWeight": 25
+    },
+    "simonSays": {
+      "weight": 1,
+      "sequenceLength": 7,
+      "cueMs": 450,
+      "gapMs": 150,
+      "responseSeconds": 10,
+      "randomStatBonus": 10
+    },
+    "bopIt": {
+      "weight": 1,
+      "actionCount": 5,
+      "secondsPerAction": 2,
+      "randomStatBonus": 10,
+      "swipeDistancePx": 28
+    },
+    "confusingColorTap": {
+      "weight": 1,
+      "responseSeconds": 3,
+      "randomStatBonus": 10
+    },
+    "popAllTheBubbles": {
+      "weight": 1,
+      "count": 10,
+      "spawnIntervalMs": 450,
+      "lifetimeSeconds": 2,
+      "randomStatBonus": 10
+    },
+    "offerSeconds": 12
+  },
+  "testing": {
+    "tapToScreenMedianMs": 50,
+    "tapToScreenP95Ms": 80,
+    "applicationRttTargetMs": 10
+  }
+}
