@@ -145,13 +145,5 @@ body {
 .projects-container img {
     width: 100%;
     height: auto;
-}
-
-.projects-container img:not(.full-color) {
     filter: invert(1) sepia(.26) brightness(.94);
-}
-
-.projects-container .full-color {
-    height: 2.25rem;
-    object-fit: contain;
 }
